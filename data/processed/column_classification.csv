@@ -1,0 +1,40 @@
+column,data_type,measurement_scale
+races.raceId,Categorical,Nominal
+races.year,Numerical discrete,Interval
+races.round,Numerical discrete,Ordinal
+races.circuitId,Categorical,Nominal
+races.name,Categorical,Nominal
+races.date,Numerical discrete,Interval
+results.resultId,Categorical,Nominal
+results.driverId,Categorical,Nominal
+results.constructorId,Categorical,Nominal
+results.number,Numerical discrete,Nominal
+results.grid,Numerical discrete,Ordinal
+results.position,Numerical discrete,Ordinal
+results.positionOrder,Numerical discrete,Ordinal
+results.points,Numerical discrete,Ratio
+results.laps,Numerical discrete,Ratio
+results.milliseconds,Numerical continuous,Ratio
+results.fastestLap,Numerical discrete,Ordinal
+results.statusId,Categorical,Nominal
+drivers.driverId,Categorical,Nominal
+drivers.number,Numerical discrete,Nominal
+drivers.dob,Numerical discrete,Interval
+drivers.nationality,Categorical,Nominal
+constructors.name,Categorical,Nominal
+constructors.nationality,Categorical,Nominal
+circuits.lat,Numerical continuous,Interval
+circuits.lng,Numerical continuous,Interval
+circuits.alt,Numerical continuous,Ratio
+circuits.country,Categorical,Nominal
+qualifying.position,Numerical discrete,Ordinal
+qualifying.q1,Numerical continuous,Ratio
+qualifying.q2,Numerical continuous,Ratio
+qualifying.q3,Numerical continuous,Ratio
+pit_stops.stop,Numerical discrete,Ordinal
+pit_stops.lap,Numerical discrete,Ordinal
+pit_stops.duration,Numerical continuous,Ratio
+pit_stops.milliseconds,Numerical continuous,Ratio
+lap_times.lap,Numerical discrete,Ordinal
+lap_times.position,Numerical discrete,Ordinal
+lap_times.milliseconds,Numerical continuous,Ratio
